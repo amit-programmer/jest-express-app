@@ -165,4 +165,4 @@ At the bottom of `app.js`, several testing-related terms are explained:
 
 **amit-programmer**
 
-🌐 [Your GitHub Profile](https://github.com/amit-programmmer)
+🌐 [Your GitHub Profile](https://github.com/amit-programmer)
